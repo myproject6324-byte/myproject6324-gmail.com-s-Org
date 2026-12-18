@@ -1,0 +1,6 @@
+{
+  "name": "Adei Abeba Academy — Academic & Result Portal",
+  "description": "Modern Ethiopian high school student result, teacher gradebook, and academic administration portal with English and Amharic support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
